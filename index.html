@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои задачи - Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="light-theme">
+    <div class="container">
+        <div class="todo-card">
+            <div class="header">
+                <h1 class="title">Мои задачи</h1>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+
+            <div class="progress">
+                <span id="progressText">Выполнено: 0 из 0</span>
+            </div>
+
+            <div class="add-task">
+                <input type="text" id="taskInput" placeholder="Добавить новую задачу..." maxlength="100">
+                <button type="button" id="addTaskBtn" class="add-btn" aria-label="Добавить задачу">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+
+            <div class="task-list" id="taskList">
+            </div>
+
+            <div class="footer">
+                <span class="total-tasks" id="totalTasks">Всего задач: 0</span>
+                <span class="remaining-tasks" id="remainingTasks">Осталось: 0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
